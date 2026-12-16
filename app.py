@@ -35,7 +35,7 @@ st.subheader("Tra cứu thông tin sinh viên")
 sv_duoc_chon = st.selectbox("Chọn một sinh viên:", df["Họ tên"])
 chi_tiet = df[df["Họ tên"] == sv_duoc_chon].iloc[0]
 col1, col2, col3, col4, col5 = st.columns(5)
-col1.metric("Chuyên cần", chi_tiet["Chuyên cần "])
+col1.metric("Chuyên cần", chi_tiet["Chuyên cần"])
 col2.metric("Giữa kỳ", chi_tiet["Giữa kỳ"])
 col3.metric("Cuối kỳ", chi_tiet["Cuối kỳ"])
 col4.metric("Tổng kết", chi_tiet["Tổng kết"])
