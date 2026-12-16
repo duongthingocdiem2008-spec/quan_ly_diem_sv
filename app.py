@@ -24,7 +24,7 @@ sv_thap_nhat = df.loc[df["Tong_ket"].idxmin()]
 so_sv_dat = (df["Tong_ket"] >= 5.0).sum()
 st.title("QUẢN LÝ ĐIỂM SINH VIÊN")
 st.subheader("Bảng điểm sinh viên")
-df_hien_thi = df.rename(columns={"Tong_ket" "Tổng kết", "Xep_loai":, "Xếp lại"})
+df_hien_thi = df.rename(columns={"Tong_ket":"Tổng kết", "Xep_loai":"Xếp lại"})
 st.dataframe(df_hien_thi, use_containers_width=True)
 st.subheader("Thống kê kết quả học tập")
 st.write(f"- Điểm tổng kết trung bình của lớp: {diem_tb_lop:.2f}")
